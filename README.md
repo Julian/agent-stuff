@@ -3,6 +3,12 @@
 Extensions for the [Pi](https://buildwithpi.ai/) coding agent.
 Inspired by [mitsuhiko's agent-stuff](https://github.com/mitsuhiko/agent-stuff).
 
+## Install
+
+```bash
+pi install git:git@github.com:Julian/agent-stuff
+```
+
 ## Extensions
 
 Custom extensions are in [`pi-extensions`](pi-extensions):
